@@ -14,5 +14,12 @@ Update bottom panel and write "updated":
 
     winUtils.updateWinPart("BottomPanel", colors.green, "updated", colors.black)
 
+Final code:
+
+    winUtils.prepareWin()
+    winUtils.updateWinPart("Window", colors.lightGray, "", colors.black)
+    winUtils.updateWinPart("TopPanel", colors.cyan, "hello world", colors.white)
+    winUtils.updateWinPart("BottomPanel", colors.green, "updated", colors.black)
+
 > Done!
 > Next part: buttons.
