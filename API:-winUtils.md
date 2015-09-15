@@ -1,6 +1,6 @@
 Basic window rendering...
 # Warning
-> You must use text color format (like colors.green)
+You must use text color format (like colors.green)
 # Functions
 winUtils.createWin(windowColor, topPanelColor, topText, topTextColor, bottomPanelColor, bottomText, bottomTextColor): creates configured via arguments window. Sets local var "created" to 1. 
 
