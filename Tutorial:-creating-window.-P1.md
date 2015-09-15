@@ -1,4 +1,6 @@
+# Note
 You can use winUtils.createWin(), but in this tutorial i'll use winUtils.prepareWin().
+I am using winUtils to render windows. This api is included into the baseOS.
 
 # Creating window
 First, let's create blank window: 
