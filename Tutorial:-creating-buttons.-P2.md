@@ -31,6 +31,7 @@ print("bar")
 end
 ````
 Also you can use other coordinate checking expression.
+
 Use elseif to check coordinates for other buttons:
 ````lua
 --Without elseif
